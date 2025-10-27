@@ -134,7 +134,7 @@ QDarkStyle==3.2.3
 QtPy==2.4.1
 quanttrader==0.5.5
 referencing==0.32.0
-requests==2.31.0
+requests==2.32.4
 rest-pandas==1.1.0
 rfc3339-validator==0.1.4
 rfc3986-validator==0.1.1
